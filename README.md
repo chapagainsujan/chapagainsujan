@@ -16,7 +16,7 @@ Agriculture Researcher | Crop Protection | Plant Pathology | Horticulture | R Pa
 
 ## About Me
 
-I am an **agriculture researcher** working in **crop protection, plant breeding and horticulture**. My work combines field and laboratory research with statistics and programming, so that biological and agricultural data can be analysed correctly and reproducibly.
+I am an **agriculture researcher** working in **crop protection, plant pathology and horticulture**. My work combines field and laboratory research with statistics and programming, so that biological and agricultural data can be analysed correctly and reproducibly.
 
 I build open-source tools in R for researchers who deal with non-normal, skewed or messy data, such as soil pH, yield, disease scores and concentrations. Find my publications and research profiles under [**Workspaces**](#workspaces) below.
 
