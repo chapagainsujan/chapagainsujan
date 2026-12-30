@@ -3,7 +3,7 @@
 <h1 align="center">Hi, I'm Sujan Chapagain</h1>
 
 <h3 align="center">
-Agriculture Researcher | Crop Protection | Plant Breeding | Horticulture | R Package Developer
+Agriculture Researcher | Crop Protection | Plant Pathology | Horticulture | R Package Developer
 </h3>
 
 <p align="center">
